@@ -11,6 +11,8 @@ build:
       context: ../
       docker:
         dockerfile: server.Dockerfile
+        noCache: true
+        pullParent: true
   local:
     useDockerCLI: false
     useBuildkit: true

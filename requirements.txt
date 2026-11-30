@@ -56,3 +56,4 @@ numpy<2
 
 git+https://github.com/yurinoviello/manim.git@custom_manim
 git+https://github.com/lamsandler/pytoon.git@custom-pytoon
+certifi>=2026.10.19
