@@ -8,6 +8,8 @@ numba==0.61.0
 fonttools==4.56.0
 manimpango==0.6.0
 datasets>=2.0.0
+# pyarrow>=22 needs numpy>=2, but numpy<2 is pinned below
+pyarrow<22
 grazie-api-gateway-client>=0.1.13
 pylint>=3.3.2,<4.0.0
 python-dotenv>=0.21.0,<0.22.0
